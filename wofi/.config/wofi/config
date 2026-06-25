@@ -1,0 +1,5 @@
+show=drun
+prompt=Search...
+allow_images=true
+width=600
+lines=10

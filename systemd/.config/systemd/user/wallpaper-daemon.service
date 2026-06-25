@@ -1,0 +1,16 @@
+[Unit]
+Description=Wallpaper Daemon (AWWW)
+After=awww.daemon.service graphical-session.target
+Requires=awww.daemon.service
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/wallpaper_changer
+Restart=on-failure
+RestartSec=2
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

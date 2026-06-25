@@ -1,0 +1,6 @@
+CompileFlags:
+  Add: [ -Iinclude, -Wall, -Wextra, -std=c11 ]
+Diagnostics:
+  Enable: true
+Format:
+  Style: file

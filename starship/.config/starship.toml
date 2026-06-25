@@ -1,0 +1,13 @@
+format = "[$directory]($style)$character "
+
+[directory]
+truncation_length = 1
+style = "cyan"
+
+[character]
+success_symbol = "[❯](#FFA500)"
+error_symbol = "[❯](red)"
+
+# after this need to add this in the bashrc or zhrc file
+# Initialize Starship prompt
+# eval "$(starship init bash)"

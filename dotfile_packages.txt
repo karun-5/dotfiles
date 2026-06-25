@@ -1,0 +1,115 @@
+# ---------------------------------------------------------------------------
+# Minimal package list for these dotfiles.
+# All of these are referenced from a config, script, or systemd unit.
+# Bootstrap installs them via pacman.
+#
+# Mapping (for non-Arch users):
+#   - alsa-utils, pipewire-pulse, pipewire-alsa, wireplumber  → audio
+#   - brightnessctl                                            → brightness keys
+#   - networkmanager, network-manager-applet                   → nm-applet / nmtui
+#   - polkit-gnome                                             → auth agent
+#   - qt5ct, qt6ct                                             → Qt theming
+#   - waybar, wofi, hyprland, hyprpaper, awww, hyprshot        → WM stack
+#   - kitty, neovim, starship, zsh                             → terminal + shell
+#   - jq, socat                                                → hypr-tabs.sh
+#   - xdg-desktop-portal-hyprland, xdg-user-dirs               → XDG plumbing
+#   - ttf-jetbrains-mono-nerd                                  → fonts
+#   - playerctl                                                → media keys
+#   - zathura, zathura-pdf-mupdf                               → PDF reader
+#   - swww                                                     → alternative wallpaper backend
+#   - grim, slurp, wl-clipboard                                → screenshots
+#   - dunst OR mako                                            → notifications
+#   - thunar                                                    → default FM
+#   - dolphin                                                  → $fileManager in hyprland.conf
+#   - gcc, json-c                                              → compile hypr_tabs / cwallpaper
+#   - make                                                     → build cwallpaper
+#   - stow                                                     → symlink manager
+# ---------------------------------------------------------------------------
+
+# --- Window manager & Wayland stack ---
+hyprland
+hyprpaper
+hyprshot
+xdg-desktop-portal-hyprland
+xdg-user-dirs
+qt5ct
+qt6ct
+polkit-gnome
+
+# --- Bar / launcher ---
+waybar
+wofi
+
+# --- Wallpaper backends (at least one is required) ---
+awww
+swww
+
+# --- Terminal / editor / shell ---
+kitty
+neovim
+zsh
+starship
+
+# --- Audio (pipewire) ---
+pipewire
+pipewire-pulse
+pipewire-alsa
+wireplumber
+alsa-utils
+pulseaudio
+
+# --- Network ---
+networkmanager
+network-manager-applet
+networkmanager-dmenu
+iw
+
+# --- Notifications ---
+mako
+
+# --- Screenshots & clipboard ---
+grim
+slurp
+wl-clipboard
+
+# --- Media keys ---
+playerctl
+
+# --- File manager (matches $fileManager in hyprland.conf) ---
+dolphin
+thunar
+
+# --- Brightness / power ---
+brightnessctl
+
+# --- PDF ---
+zathura
+zathura-pdf-mupdf
+
+# --- Shell tooling ---
+fzf
+zoxide
+jq
+socat
+
+# --- Fonts ---
+ttf-jetbrains-mono-nerd
+noto-fonts
+noto-fonts-emoji
+
+# --- Build tools (for the bundled C programs) ---
+gcc
+make
+json-c
+
+# --- Dotfile management ---
+stow
+git
+
+# --- Optional but referenced ---
+htop
+btop
+tree
+fd
+unzip
+zip

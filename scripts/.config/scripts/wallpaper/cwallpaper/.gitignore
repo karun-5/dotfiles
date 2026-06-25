@@ -1,0 +1,11 @@
+# Build artifacts
+*.o
+build/
+
+# Compiled binary (produced by `make`)
+wallpaper_changer
+
+# Editor / IDE
+.vscode/
+.idea/
+compile_commands.json
