@@ -32,7 +32,9 @@ local options = {
   relativenumber = true,
   numberwidth = 4,
   signcolumn = "yes",
-  wrap = false,
+  wrap = true,
+  linebreak = true,
+  breakindent = true,
   scrolloff = 4,
   sidescrolloff = 4,
   foldenable = true,
@@ -60,4 +62,3 @@ vim.api.nvim_create_autocmd("FileType", {
     vim.opt_local.foldlevel = 99
   end,
 })
-
