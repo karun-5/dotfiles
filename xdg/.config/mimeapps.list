@@ -1,2 +1,7 @@
 [Default Applications]
 application/pdf=zathura.desktop;org.pwmt.zathura.desktop;
+text/html=brave-origin.desktop
+x-scheme-handler/http=brave-origin.desktop
+x-scheme-handler/https=brave-origin.desktop
+x-scheme-handler/about=brave-origin.desktop
+x-scheme-handler/unknown=brave-origin.desktop

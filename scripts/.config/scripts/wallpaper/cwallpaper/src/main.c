@@ -1,7 +1,7 @@
 #define _POSIX_C_SOURCE 200809L
+#include "../include/config.h"
 #include "../include/selector.h"
 #include "../include/setter.h"
-#include "../include/config.h"
 #include "file_scanner.h"
 #include <stdio.h>
 #include <stdlib.h>
@@ -15,17 +15,22 @@ char *prv_img = NULL;
 
 int main() {
   // Try to load the user-provided config first.
-  Config cfg;
+  // Config cfg;
   const char *cfg_path = getenv("CWALLPAPER_CONFIG");
-  if (!cfg_path) cfg_path = "config/default.conf";
+  if (!cfg_path)
+    cfg_path = "config/default.conf";
 
   char resolved_dir[MAX_PATH];
-  if (load_config(cfg_path, &cfg) == 0 && cfg.directory[0] != '\0') {
-    snprintf(resolved_dir, sizeof(resolved_dir), "%s", cfg.directory);
-  } else {
+  /* if (load_config(cfg_path, &cfg) == 0 && cfg.directory[0] != '\0') {
+     snprintf(resolved_dir, sizeof(resolved_dir), "%s", cfg.directory);
+   } else
+   */
+  {
     const char *home = getenv("HOME");
-    if (!home) home = "/tmp";
-    snprintf(resolved_dir, sizeof(resolved_dir), "%s%s", home, default_dir_suffix);
+    if (!home)
+      home = "/tmp";
+    snprintf(resolved_dir, sizeof(resolved_dir), "%s%s", home,
+             default_dir_suffix);
   }
 
   WallpaperList *list = malloc(sizeof(WallpaperList));
